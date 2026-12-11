@@ -16,6 +16,8 @@ partial class ReportsPage
         lblStatus = new Label();
         progress = new ProgressBar();
         btnRefresh = new Button();
+        btnExport = new Button();
+        btnCancel = new Button();
         dtpTo = new DateTimePicker();
         lblTo = new Label();
         dtpFrom = new DateTimePicker();
@@ -37,13 +39,15 @@ partial class ReportsPage
         pnlTop.Controls.Add(lblStatus);
         pnlTop.Controls.Add(progress);
         pnlTop.Controls.Add(btnRefresh);
+        pnlTop.Controls.Add(btnExport);
+        pnlTop.Controls.Add(btnCancel);
         pnlTop.Controls.Add(dtpTo);
         pnlTop.Controls.Add(lblTo);
         pnlTop.Controls.Add(dtpFrom);
         pnlTop.Controls.Add(lblFrom);
         pnlTop.Dock = DockStyle.Top;
         pnlTop.Name = "pnlTop";
-        pnlTop.Size = new Size(1000, 52);
+        pnlTop.Size = new Size(1000, 78);
         pnlTop.TabIndex = 0;
         //
         // lblFrom
@@ -90,12 +94,37 @@ partial class ReportsPage
         btnRefresh.UseVisualStyleBackColor = false;
         btnRefresh.Click += btnRefresh_Click;
         //
+        // btnExport
+        //
+        btnExport.BackColor = Color.FromArgb(22, 163, 74);
+        btnExport.FlatAppearance.BorderSize = 0;
+        btnExport.FlatStyle = FlatStyle.Flat;
+        btnExport.ForeColor = Color.White;
+        btnExport.Location = new Point(542, 6);
+        btnExport.Name = "btnExport";
+        btnExport.Size = new Size(170, 34);
+        btnExport.TabIndex = 3;
+        btnExport.Text = "Export manifest (CSV)";
+        btnExport.UseVisualStyleBackColor = false;
+        btnExport.Click += btnExport_Click;
+        //
+        // btnCancel
+        //
+        btnCancel.Enabled = false;
+        btnCancel.Location = new Point(722, 6);
+        btnCancel.Name = "btnCancel";
+        btnCancel.Size = new Size(90, 34);
+        btnCancel.TabIndex = 4;
+        btnCancel.Text = "Cancel";
+        btnCancel.UseVisualStyleBackColor = true;
+        btnCancel.Click += btnCancel_Click;
+        //
         // progress
         //
-        progress.Location = new Point(548, 14);
+        progress.Location = new Point(0, 50);
         progress.MarqueeAnimationSpeed = 30;
         progress.Name = "progress";
-        progress.Size = new Size(140, 18);
+        progress.Size = new Size(240, 18);
         progress.Style = ProgressBarStyle.Marquee;
         progress.Visible = false;
         //
@@ -103,9 +132,9 @@ partial class ReportsPage
         //
         lblStatus.AutoSize = true;
         lblStatus.ForeColor = Color.FromArgb(107, 114, 128);
-        lblStatus.Location = new Point(700, 12);
+        lblStatus.Location = new Point(252, 48);
         lblStatus.Name = "lblStatus";
-        lblStatus.Text = "";
+        lblStatus.Text = "Ready";
         //
         // pnlSummary
         //
@@ -192,6 +221,8 @@ partial class ReportsPage
     private Label lblTo;
     private DateTimePicker dtpTo;
     private Button btnRefresh;
+    private Button btnExport;
+    private Button btnCancel;
     private ProgressBar progress;
     private Label lblStatus;
     private Panel pnlSummary;

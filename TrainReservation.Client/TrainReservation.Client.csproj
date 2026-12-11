@@ -10,6 +10,17 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <!-- message framing shared with TrainReservation.Server -->
+    <Compile Include="..\Shared\Wire.cs" Link="Services\Wire.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- database connection settings and the schema script, copied next to the .exe -->
+    <None Update="appsettings.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\Database\schema.sql" Link="Database\schema.sql" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.1" />
   </ItemGroup>
 

@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="TrainReservation.Client/TrainReservation.Client.csproj" />
+  <Project Path="TrainReservation.Server/TrainReservation.Server.csproj" />
 </Solution>

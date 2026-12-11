@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>disable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyTitle>Train Reservation - Station Live Desk Server</AssemblyTitle>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- message framing shared with TrainReservation.Client -->
+    <Compile Include="..\Shared\Wire.cs" Link="Wire.cs" />
+  </ItemGroup>
+
+</Project>
